@@ -1,0 +1,1 @@
+http://mysqlserverteam.com/tag/strict-mode/
