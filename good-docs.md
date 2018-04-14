@@ -10,3 +10,6 @@ http://ftp.nchu.edu.tw/MySQL/doc/refman/5.0/en/quick-install.html
 https://www.igvita.com/2011/08/01/protocol-buffers-avro-thrift-messagepack/
 
 https://stackoverflow.com/questions/2961753/how-to-hide-files-generated-by-custom-tool-in-visual-studio
+
+
+http://www.albahari.com/threading/part2.aspx#_Blocking_Versus_Spinning
