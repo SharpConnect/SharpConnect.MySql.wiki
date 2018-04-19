@@ -13,3 +13,5 @@ https://stackoverflow.com/questions/2961753/how-to-hide-files-generated-by-custo
 
 
 http://www.albahari.com/threading/part2.aspx#_Blocking_Versus_Spinning
+
+https://www.infoworld.com/article/3229360/application-development/how-to-use-the-volatile-keyword-in-c.html
