@@ -17,3 +17,11 @@ http://www.albahari.com/threading/part2.aspx#_Blocking_Versus_Spinning
 https://www.infoworld.com/article/3035134/application-development/how-to-work-with-threads-in-c.html
 
 https://www.infoworld.com/article/3229360/application-development/how-to-use-the-volatile-keyword-in-c.html
+
+
+https://stackoverflow.com/questions/3049467/is-c-sharp-random-number-generator-thread-safe
+
+https://msdn.microsoft.com/en-us/library/system.threading.monitor.isentered(v=vs.110).aspx
+
+
+https://stackoverflow.com/questions/12033725/c-sharp-how-to-detect-an-object-is-already-locked/12046333
